@@ -79,6 +79,14 @@
       skills: 'LLMs agents ai GUI'
 
 		}, 
+		{
+			title: 'provenance',
+			desc: 'cryptographic assurance that a video feed came from a physical capture device',
+			link: 'https://devpost.com/software/neurogrep',
+			info: 'made in a few hours to clutch a win at Hack the Nest!',
+      skills: 'crypto GUI CV'
+
+		}, 
 
 	];
   const remove = (item, array) => {array.length > 1 ? array.splice(array.indexOf(item), 1) : array.pop(); }
