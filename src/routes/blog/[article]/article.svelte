@@ -84,7 +84,7 @@ return str.startsWith(head,1) || str.startsWith(head,0)
 		</div>
 		{#each content.split('\\n') as paragraph}
       {#if (lineStartsWith(paragraph, "\\img"))}
-        <a href={paragraph.split(';')[3]} target="_blank">
+        <a href={paragraph.split(';')[3] || `/pics/${paragraph.split(';')[1]}`} target="_blank">
         <img src={asset(`/pics/${paragraph.split(';')[1]}`)} alt={paragraph.split(';')[2]} />
         </a>
         <br>

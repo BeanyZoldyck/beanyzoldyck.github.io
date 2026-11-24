@@ -22,7 +22,7 @@ We append the complete key to the message, using character delimiters for the pr
 We can now take the random output back to our plaintext!\n
 \br\n\n
 
-Thus far is the (altered) write up I made a few years back when I didn’t have a direction for this project. You may have noticed that we algorithm described is closer to obfuscation considering you send the key with the message. This means that with knowledge of the algorithm, you could easily decrypt messages.\n\n
+Thus far is the (altered) write up I made a few years back when I didn’t have a direction for this project. You may have noticed that the algorithm described is closer to obfuscation considering you send the key with the message. This means that with knowledge of the algorithm, you could easily decrypt messages.\n\n
 Recently, though, I made some additions to the algorithm that’s solve this problem so it can actually be called encryption:\n 
 For one, instead of randomly generating, the triplet set Q, the two messengers share a private key that the RNG is seeded from. After sending a message you increment the seed so that the next exchange is not the same as last. \n\n
 This is mediated using the message metadata. Since the ordering of the triplets doesn’t matter, we use the lexicographical ordering permutation to encode a secret message that stores this index:\n
