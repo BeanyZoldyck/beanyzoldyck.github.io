@@ -13,8 +13,9 @@
 committed to the "tech hipster" bit
 lowercase enjoyer
 dont look at the site's source code it'll ruin your day
-just leave if you hate inconsistent capitalization
 this blog doesn't look good enough to call a "portfolio"`.split('\n')
+  let index = $state(Number.parseInt(Math.abs(Math.random())*intros.length))
+  let intro = $derived(intros[index]);
 </script>
 
 <section class="py-20">
@@ -22,7 +23,7 @@ this blog doesn't look good enough to call a "portfolio"`.split('\n')
 		hi, i'm <span class="text-purple-200">chuka</span>
 	</h1>
 	<div class="inline-flex">
-		<p class="mb-8 text-xl text-purple-400 md:text-2xl">{intros.sort(() => Math.random() - 0.5)[0]}</p>
+		<p class="mb-8 text-xl text-purple-400 md:text-2xl" onclick={()=>{index++; index %= intros.length}}>{intro}</p>
 		<!-- <p class="mb-8 text-xl text-black hover:text-purple-400 md:text-2xl"> -->
 		<!-- 	, typically in lowercase -->
 		<!-- </p> -->
