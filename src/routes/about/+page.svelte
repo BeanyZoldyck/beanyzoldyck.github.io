@@ -16,24 +16,24 @@
 
 	<div class="space-y-6">
 		<div class="border-l-2 border-purple-700 pl-6">
-			<p class="text-lg text-purple-400">i'm a programmer who loves making things.</p>
+			<p class="text-lg text-purple-400">i'm someone who loves to learn by doing things.</p>
 		</div>
 
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
-				i am self taught in programming, first learning python in highscool and most recently have gotten into ML/webdev (not react).
+				i am self taught in programming, first learning python in highscool and from there getting into ML/webdev (not react).
 			</p>
 		</div>
 
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
-				I am currently employed at <a
+				I am employed at <a
 					href="https://magichour.ai"
 					class="text-purple-700"
 					target="_blank"
 				>
 					Magic Hour</a
-				>, where I am having a blast working on out AI UGC tooling!
+				>, where I enjoy researching and developing AI video tooling
 			</p>
 		</div>
 		<div class="border-l-2 border-purple-700 pl-6">
@@ -46,22 +46,22 @@
 					lifting</a
 				>,
 				<a href="https://youtu.be/5QIY6ID1YlM" class="text-purple-700" target="_blank">Overwatch</a
-				>, and <a href="https://devpost.com/software/moggie" class="text-purple-700" target="_blank">hackathons</a
+				>, <a href="https://devpost.com/cezeoke" class="text-purple-700" target="_blank">hackathons</a
 				>
-        linked are my proudest acheivments in those passions.
+        <!-- linked are my proudest acheivments in those passions. -->
 			</p>
 		</div>
 
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
-        my current tech stack is neovim (btw) + opencode on my laptop, and IDLE + vscode/opencode on my desktop. I usually deploy apps with sveltekit + firebase.
+        my current tech stack is neovim (btw) + opencode on my laptop. I usually deploy apps with sveltekit + firebase.
 			</p>
 		</div>
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
 				i am <a href="https://www.16personalities.com/" class="text-purple-700" target="_blank"
 					>INTJ</a
-				>, relatively bearish on AI, 22.5
+				>, 22.5
 				<a href="https://ffmicalculator.org/" class="text-purple-700" target="_blank">FFMI</a>, and
 				my favorite color is purple/black (if you couldn't tell).
 			</p>
@@ -73,8 +73,8 @@
 					>glm5.3-flash</a
 				>, <a href="https://www.deepseek.com/en/" class="text-purple-700" target="_blank"
 					>deepseekv4.1 flash</a
-				>, <a href="https://openai.com/index/introducing-gpt-5-3-codex/" class="text-purple-700" target="_blank"
-					>gpt sol</a
+				>, <a href="" class="text-purple-700" target="_blank"
+					>opus 5.5</a
 				>, and <a href="https://huggingface.co/Qwen/Qwen3.8-27B" class="text-purple-700" target="_blank"
 					>qwen3.8</a
 				>.			</p>
