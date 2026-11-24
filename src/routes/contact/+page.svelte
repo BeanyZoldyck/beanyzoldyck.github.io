@@ -67,9 +67,27 @@
 							></path></svg
 						>`
 		},
+    {
+      name: 'youtube',
+      link: 'https://www.youtube.com/@chukaze',
+      svg: `<?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg width="80px" height="80px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M20.5949 4.45999C21.5421 4.71353 22.2865 5.45785 22.54 6.40501C22.9982 8.12001 23 11.7004 23 11.7004C23 11.7004 23 15.2807 22.54 16.9957C22.2865 17.9429 21.5421 18.6872 20.5949 18.9407C18.88 19.4007 12 19.4007 12 19.4007C12 19.4007 5.12001 19.4007 3.405 18.9407C2.45785 18.6872 1.71353 17.9429 1.45999 16.9957C1 15.2807 1 11.7004 1 11.7004C1 11.7004 1 8.12001 1.45999 6.40501C1.71353 5.45785 2.45785 4.71353 3.405 4.45999C5.12001 4 12 4 12 4C12 4 18.88 4 20.5949 4.45999ZM15.5134 11.7007L9.79788 15.0003V8.40101L15.5134 11.7007Z" stroke="currentColor" stroke-linejoin="round"/>
+</svg>`
+    },
+    {
+      name:'dev.to',
+      link: 'https://dev.to/chuka_ze/',
+      svg: `<?xml version="1.0" encoding="utf-8"?><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+<svg xmlns="http://www.w3.org/2000/svg"
+aria-label="dev.to" role="img"
+viewBox="0 0 512 512"
+width="90px" height="90px"
+rx="15%"><path fill="currentColor" d="M140.47 203.94h-17.44v104.47h17.45c10.155-.545 17.358-8.669 17.47-17.41v-69.65c-.696-10.364-7.796-17.272-17.48-17.41zm45.73 87.25c0 18.81-11.61 47.31-48.36 47.25h-46.4V172.98h47.38c35.44 0 47.36 28.46 47.37 47.28zm100.68-88.66H233.6v38.42h32.57v29.57H233.6v38.41h53.29v29.57h-62.18c-11.16.29-20.44-8.53-20.72-19.69V193.7c-.27-11.15 8.56-20.41 19.71-20.69h63.19zm103.64 115.29c-13.2 30.75-36.85 24.63-47.44 0l-38.53-144.8h32.57l29.71 113.72 29.57-113.72h32.58z"/></svg>`
+    },
 		{
 			name: 'linkedin',
-			link: 'https://linkedin.com/in/chukaez',
+			link: 'https://linkedin.com/in/chukaze',
 			svg: `<svg
 						fill="none"
 						stroke="currentColor"
@@ -131,7 +149,7 @@
 		</div>
 
 		<div class="border-l-2 border-purple-700 pl-6">
-			<p class="mb-4 text-lg text-purple-400">find me online:</p>
+			<p class="mb-4 text-lg text-purple-400">find me online (look away if you hate misalignment):</p>
 			<div class="grid w-100 grid-cols-2 space-y-4">
 				{#each contacts.sort(() => Math.random() - 0.5) as contact}
 					<!-- content here -->
