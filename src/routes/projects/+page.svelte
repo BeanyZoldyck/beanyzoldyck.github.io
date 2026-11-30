@@ -56,9 +56,9 @@
 
 		}, 
 		{
-			title: 'yolo-train',
+			title: 'yolo-tune',
 			desc: 'GUI to assist in labeling a dataset to finetune a YOLO model with',
-			link: 'https://github.com/BeanyZoldyck/yolo-train',
+			link: 'https://github.com/BeanyZoldyck/yolo-tune',
 			info: '',
       skills: 'CV ai GUI'
 
