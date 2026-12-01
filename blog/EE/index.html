@@ -13,26 +13,26 @@
 			href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap"
 			rel="stylesheet"
 		/>
-		<link href="../../_app/immutable/entry/start.B7_LSGPA.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/0b63jize.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/start.B5Cw7utV.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C0aePXAE.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BNAxctL_.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/Cf1bOS96.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/BVTjiKS0.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BL6z2PxX.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BSea_HIf.js" rel="modulepreload">
-		<link href="../../_app/immutable/entry/app.DEBSoXr8.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.BvUYZ9TY.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/ogAQL6TL.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/2jgYLkbC.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/D5Swp-0a.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/dJ38Cv9H.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/9cgZWzs4.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/iVLhHNg3.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/0.C-CXsOPK.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.BGQ2mhdV.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BU6uWUxB.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BxY8eZTd.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/B3wbBwN1.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/BKrl1THz.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/6.yNLp5qHP.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/sUwR4tVt.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C8zDZm6M.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/6.DVV_rz7x.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BC9i2CUr.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/0WArOlFN.js" rel="modulepreload">
 		<!--12qhfyh--><!----><!--udl200--><meta property="og:title" content="ezeoke encryption"/> <meta property="og:description" content="synopsis of a peculiar encryption algorithm I first made 7 years ago."/> <meta property="og:image" content=""/> <meta property="og:url" content="https://chukaze.dev"/> <meta property="og:type" content="website"/> <meta name="twitter:card" content="summary_large_image"/> <meta name="twitter:title" content="chukaze.dev"/> <meta name="twitter:description" content="Personal site"/> <meta name="twitter:image" content="https://chukaze.dev"/><!----><title>chukaze</title>
 		<link href="../../_app/immutable/assets/0.CrpxH3Cf.css" rel="stylesheet">
@@ -66,19 +66,19 @@ For one, instead of randomly generating, the triplet set Q, the two messengers s
 This is mediated using the message metadata. Since the ordering of the triplets doesn’t matter, we use the lexicographical ordering permutation to encode a secret message that stores this index:</p><!--]--><!--[0--><a href="/pics/ee5.png" target="_blank"><img src="../../pics/ee5.png" alt="ciphertext -> ascii triplet -> ordinal ranking -> lexicographical encoding -> base 6 number"/></a> <br/><!--]--><!--[-1--><p class="text-white break-words">
  The meta number is the truncated SHA256 hash of the mutual seed, multiplied by the message index. Two mutual parties with the same seed can recover this index by hashing the seed, dividing the Meta number by this hash to retrieve the message index, and add that to the seed to generate the correct Q set. Note that you don't need the seed to recover this meta number, it is just derived from the ciphertext triplet ordering.</p><!--]--><!--[-1--><p class="text-white break-words"></p><!--]--><!--[-1--><p class="text-white break-words">
  One more addition to this algorithm, for every 30 characters a message has, we increment the index once more and regenerate the key dictionary so that the algorithm is resistant to frequency attacks. This is all in the demo as well.</p><!--]--><!--[-1--><p class="text-white break-words"> YkQgjUwrZCKn6F0Nqe7ruA3QwZr06Fur7KnCs24eqNCO0Neq4wxzVLf0mJHyRV1RiR8iTn8ksZEe2fE7QQvGRO2GGL
-</p><!--]--><!--]--></div> <div class="mt-15 border-l-2 border-purple-900 pl-6"><a class="text-lg text-purple-800" href="../../blog">← back</a></div></section><!--]--><!--]--><!----></main> <footer class="mt-12 border-t border-purple-900 py-6"><div class="mx-auto max-w-4xl px-6 text-sm text-purple-500">all hallucinations on this site are my own</div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+</p><!--]--><!--]--></div> <div class="mt-15 border-l-2 border-purple-900 pl-6"><a class="text-lg text-purple-800" href="../../blog">← back</a></div></section><!--]--><!--]--><!----></main> <footer class="mt-12 border-t border-purple-900 py-6"><div class="mx-auto max-w-4xl px-6 text-sm text-purple-500">no matrices were multiplied in the making of this site</div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_19xx7oa = {
+					__sveltekit_1hpl7lq = {
 						base: new URL("../..", location).pathname.slice(0, -1)
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../_app/immutable/entry/start.B7_LSGPA.js"),
-						import("../../_app/immutable/entry/app.DEBSoXr8.js")
+						import("../../_app/immutable/entry/start.B5Cw7utV.js"),
+						import("../../_app/immutable/entry/app.BvUYZ9TY.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 6],
