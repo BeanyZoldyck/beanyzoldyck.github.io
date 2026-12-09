@@ -1,4 +1,4 @@
-This is a submission for the \a;MLH x DEV Writing Challenge;https://dev.to/chuka_ze/is-it-possible-to-solve-deepfakes-before-brunch-4o1f;\n
+This is a submission for the \a;MLH x DEV Writing Challenge;https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e;\n
 \n\n
 Trying to spot something that looks AI-generated isn't a reliable answer. I work at an AI UGC (user generated content) company, Magic Hour, so I can tell you firsthand about how indistinguishable AI video can be to a non skeptical human eye. In addition to that, these video models are just getting better and more accessible, as if our parents didn't already believe \a;Will Smith would eat spagetti that sloppily.;https://tenor.com/view/will-smith-eating-spaghetti-will-smith-spaghetti-ai-gif-12546117032276153065;\n
 A large driving force in this innovation is the profit incentive to generate perceptually isomorphic video:\n
