@@ -39,7 +39,7 @@
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
 				my hobbies include <a
-					href="https://x.com/chuka_ze/status/2102551076243124562?s=20"
+					href="https://x.com/chuka_ze/status/2125090414302802039?s=20"
 					class="text-purple-700"
 					target="_blank"
 				>
@@ -70,7 +70,7 @@
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
 				my favorite models are <a href="https://cursor.com/blog/composer-2-5" class="text-purple-700" target="_blank"
-					>glm5.3-flash</a
+					>diffueraser</a
 				>, <a href="https://www.deepseek.com/en/" class="text-purple-700" target="_blank"
 					>deepseekv4.1 flash</a
 				>, <a href="" class="text-purple-700" target="_blank"

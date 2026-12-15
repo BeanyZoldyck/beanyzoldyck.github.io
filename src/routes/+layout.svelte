@@ -1,8 +1,10 @@
 <script lang="ts">
 	import './layout.css';
 	import { resolve } from '$app/paths';
+  import {onMount} from 'svelte'
   let blurbs: Array<string> = `artisinal, handwritten blogsite (no ai)
 completely handwritten website. (excluding the million libraries...)
+despite the copius amounts of purple, I can promise you this site isnt ai..
 I manually wrote this site—including that em dash
 no matrices were multiplied in the making of this site
 No LLMs. just me, a keyboard, and copious free time
@@ -13,6 +15,81 @@ this site was made by 1 (me) person and zero (0) GPUs`.split('\n')
   let index = $state(Number.parseInt(Math.abs(Math.random())*blurbs.length))
   let blurb = $derived(blurbs[index]);
 	let { children } = $props();
+onMount(()=>{return;
+const starsWrapper = document.querySelector("body");
+
+
+const stars = new Array(400).fill(0).map(() => {
+
+  const star = document.createElement("div");
+  star.classList.add("star");
+  const colors = "viol2t orange red yellow".split(' ');
+    if (Math.random() < 0.24) {
+      let color = colors[Number.parseInt(Math.random()*colors.length)];
+      star.classList.add(color)
+  }
+      else {
+
+      star.classList.add("white")
+      }
+
+  starsWrapper?.append(star);
+
+
+  const side = !Math.random() < (window.innerWidth/(window.innerWidth+window.innerHeight));
+  return {
+
+    star,
+
+    x: Math.random() * window.innerWidth,
+
+    y: 0, //window.innerWidth,//Math.random() * window.innerHeight,
+
+    r: Math.random() * 2
+
+  };
+
+});
+
+
+
+function update() {
+
+  stars.forEach((star) => {
+
+    star.x -= star.r;
+
+    star.y += star.r;
+
+    if (star.x > window.innerWidth || star.y > window.innerHeight || star.y < 0 || star.x < 0) {
+
+      let pos = Math.floor(Math.random() * window.innerWidth);
+
+      let h = Math.floor(Math.random() * window.innerHeight);
+
+      star.x = pos;
+
+      star.y = 0;
+
+    }
+
+
+
+
+    star.star.style.transform = `translate(${star.x}px, ${star.y}px) scale(${star.r})`;
+
+    star.star.style.opacity = `${star.r / 2}`;
+
+  });
+
+  requestAnimationFrame(update);
+
+}
+
+
+
+requestAnimationFrame(update);
+})
 </script>
 
 <svelte:head>
@@ -31,7 +108,7 @@ this site was made by 1 (me) person and zero (0) GPUs`.split('\n')
 	</nav>
 </header>
 
-<main class="mx-auto min-h-screen max-w-4xl px-6 py-12">
+<main class="mx-auto min-h-screen max-w-4xl px-6 py-12 star">
 	{@render children()}
 </main>
 
