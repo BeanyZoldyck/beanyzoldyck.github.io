@@ -4,7 +4,7 @@
   import {onMount} from 'svelte'
   let blurbs: Array<string> = `artisinal, handwritten blogsite (no ai)
 completely handwritten website. (excluding the million libraries...)
-despite the copius amounts of purple, I can promise you this site isnt ai..
+despite the copius amounts of purple, this site isnt ai..
 I manually wrote this site—including that em dash
 no matrices were multiplied in the making of this site
 No LLMs. just me, a keyboard, and copious free time

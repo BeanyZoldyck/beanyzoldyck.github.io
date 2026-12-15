@@ -6,8 +6,7 @@
 			"Embedded Systems/Microcontrollers",
 			"Math (mostly Calculus)",
 			"Machine Learning",
-			"SvelteKit",
-			"Lifing (Bench Press & Deadlift)",
+			"Lifting (Bench Press & Deadlift)",
   ]
 </script>
 
@@ -21,7 +20,7 @@
 
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
-				i am self taught in programming, first learning python in highscool and from there getting into ML/webdev (not react).
+				i am self taught in programming, first learning python in highscool and from there getting into ML/webdev (non slop).
 			</p>
 		</div>
 
@@ -44,9 +43,9 @@
 					target="_blank"
 				>
 					lifting</a
-				>,
-				<a href="https://youtu.be/5QIY6ID1YlM" class="text-purple-700" target="_blank">Overwatch</a
-				>, <a href="https://devpost.com/cezeoke" class="text-purple-700" target="_blank">hackathons</a
+				> & 
+				<!-- <a href="https://youtu.be/5QIY6ID1YlM" class="text-purple-700" target="_blank">Overwatch</a>,  -->
+				<a href="https://devpost.com/cezeoke" class="text-purple-700" target="_blank">hackathons</a
 				>
         <!-- linked are my proudest acheivments in those passions. -->
 			</p>
@@ -54,7 +53,7 @@
 
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
-        my current tech stack is neovim (btw) + opencode on my laptop. I usually deploy apps with sveltekit + firebase.
+        my current favorite harness is opencode. I usually make and deploy apps with sveltekit, firebase, react, and/or cloudflare.
 			</p>
 		</div>
 		<div class="border-l-2 border-purple-700 pl-6">
@@ -63,21 +62,23 @@
 					>INTJ</a
 				>, 22.5
 				<a href="https://ffmicalculator.org/" class="text-purple-700" target="_blank">FFMI</a>, and
-				my favorite color is purple/black (if you couldn't tell).
+				my favorite color is purple/black, if you couldn't tell.
 			</p>
 		</div>
 
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
-				my favorite models are <a href="https://cursor.com/blog/composer-2-5" class="text-purple-700" target="_blank"
-					>diffueraser</a
-				>, <a href="https://www.deepseek.com/en/" class="text-purple-700" target="_blank"
-					>deepseekv4.1 flash</a
-				>, <a href="" class="text-purple-700" target="_blank"
+				my current favorite models are <a href="https://aistudio.google.com/docs/models/gemini-3.8-flash" class="text-purple-700" target="_blank"
+					>gemini3.8-flash</a
+				> (for vl), <a href="https://aistudio.google.com/docs/models/gemini-decision-1" class="text-purple-700" target="_blank"
+					>gemini-decision-1</a
+				>/<a href="https://typesafe.ai/blog/jev-1-14" class="text-purple-700" target="_blank"
+					>jev</a
+				>, <a href="https://x.com/chuka_ze/status/2122833136467763578" class="text-purple-700" target="_blank"
 					>opus 5.5</a
-				>, and <a href="https://huggingface.co/Qwen/Qwen3.8-27B" class="text-purple-700" target="_blank"
-					>qwen3.8</a
-				>.			</p>
+				>, and <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-purple-700" target="_blank"
+					>qwen4</a
+				> (or really anything from The Big Baba).			</p>
 		</div>
 		<h2 class="mt-12 mb-6 text-2xl font-bold text-purple-300">passions</h2>
 		<div class="grid gap-3">
