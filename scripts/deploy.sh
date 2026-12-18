@@ -1,10 +1,25 @@
 #!/usr/bin/env bash
 # Deploys chukaze.dev through .github/workflows/pages.yml.
-# If the portfolio folder changed, its zip on the "portfolio" draft release is replaced first.
+# If the portfolio or resume changed, its asset on the matching draft release is replaced first.
 set -euo pipefail
 
 REPO=BeanyZoldyck/beanyzoldyck.github.io
 PORTFOLIO_DIR=${PORTFOLIO_DIR:-$HOME/magichour/portfolio}
+RESUME_DIR=${RESUME_DIR:-$HOME/Documents/resume}
+
+# upload_if_changed RELEASE FILE: replaces the release's asset of the same name unless the hashes match
+upload_if_changed() {
+  local local_sha remote_sha
+  local_sha=sha256:$(sha256sum "$2" | cut -d' ' -f1)
+  remote_sha=$(gh api "repos/$REPO/releases" \
+    --jq ".[] | select(.tag_name == \"$1\") | .assets[] | select(.name == \"$(basename "$2")\") | .digest")
+  if [ "$local_sha" = "$remote_sha" ]; then
+    echo "${1^} unchanged"
+  else
+    echo "Uploading ${1}"
+    gh release upload "$1" "$2" --clobber -R "$REPO"
+  fi
+}
 
 if [ -d "$PORTFOLIO_DIR" ]; then
   cd "$PORTFOLIO_DIR"
@@ -18,19 +33,20 @@ if [ -d "$PORTFOLIO_DIR" ]; then
   zip=$(mktemp -d)/portfolio.zip
   # -X keeps the zip byte-identical when nothing changed, so its hash can be compared
   zip -qrX "$zip" index.html portfolio-appendix.pdf media -x 'media/*.json'
-  local_sha=sha256:$(sha256sum "$zip" | cut -d' ' -f1)
-  remote_sha=$(gh api "repos/$REPO/releases" \
-    --jq '.[] | select(.tag_name == "portfolio") | .assets[] | select(.name == "portfolio.zip") | .digest')
-
-  if [ "$local_sha" = "$remote_sha" ]; then
-    echo "Portfolio unchanged"
-  else
-    echo "Uploading portfolio"
-    gh release upload portfolio "$zip" --clobber -R "$REPO"
-  fi
+  upload_if_changed portfolio "$zip"
   cd - >/dev/null
 else
   echo "No portfolio at $PORTFOLIO_DIR, deploying the current release"
+fi
+
+if [ -d "$RESUME_DIR" ]; then
+  if [ "$RESUME_DIR/resume.tex" -nt "$RESUME_DIR/resume.pdf" ]; then
+    echo "resume.tex changed, rebuilding"
+    "$RESUME_DIR/build.sh"
+  fi
+  upload_if_changed resume "$RESUME_DIR/resume.pdf"
+else
+  echo "No resume at $RESUME_DIR, deploying the current release"
 fi
 
 if [ -n "$(git log origin/main..main --oneline 2>/dev/null)" ]; then
@@ -41,4 +57,4 @@ gh workflow run pages.yml -R "$REPO" --ref main
 sleep 5
 gh run watch "$(gh run list -w pages.yml -R "$REPO" -L 1 --json databaseId --jq '.[0].databaseId')" \
   -R "$REPO" --exit-status > /dev/null
-echo "Deployed: https://chukaze.dev  https://chukaze.dev/portfolio/"
+echo "Deployed: https://chukaze.dev  https://chukaze.dev/portfolio/  https://chukaze.dev/resume"

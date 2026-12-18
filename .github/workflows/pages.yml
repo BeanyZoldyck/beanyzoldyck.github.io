@@ -1,6 +1,5 @@
-# Builds the site and adds /portfolio from the "portfolio" draft release.
-# To update the portfolio without a commit:
-#   gh release upload portfolio portfolio.zip --clobber && gh workflow run pages.yml
+# Builds the site and adds /portfolio and /resume from the "portfolio" and "resume" draft releases.
+# `npm run deploy` uploads whichever changed and runs this, without a commit.
 name: Deploy Pages
 
 on:
@@ -37,6 +36,19 @@ jobs:
         run: |
           gh release download portfolio -R "$GITHUB_REPOSITORY" -p portfolio.zip -D "$RUNNER_TEMP"
           unzip -q "$RUNNER_TEMP/portfolio.zip" -d build/portfolio
+      - name: Add resume
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p build/resume
+          gh release download resume -R "$GITHUB_REPOSITORY" -p resume.pdf -O build/resume/Chuka-Ezeoke-Resume.pdf
+          cat > build/resume/index.html <<'EOF'
+          <!doctype html>
+          <meta charset="utf-8">
+          <title>Chuka Ezeoke · Resume</title>
+          <meta http-equiv="refresh" content="0; url=Chuka-Ezeoke-Resume.pdf">
+          <a href="Chuka-Ezeoke-Resume.pdf">Chuka Ezeoke · Resume (PDF)</a>
+          EOF
       - uses: actions/upload-pages-artifact@v5
         with:
           path: build
