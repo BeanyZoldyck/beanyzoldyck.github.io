@@ -51,15 +51,19 @@ return str.startsWith(head,1) || str.startsWith(head,0)
   <!-- Basic Open Graph Tags for Discord & Twitter -->
   <meta property="og:title" content={article.title} />
   <meta property="og:description" content={article.header} />
-  <meta property="og:image" content={article.thumbnail} />
+  {#if article.thumbnail}
+    <meta property="og:image" content={article.thumbnail} />
+  {/if}
   <meta property="og:url" content="https://chukaze.dev" />
   <meta property="og:type" content="website" />
 
   <!-- Twitter Card Tags -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="chukaze.dev" />
-  <meta name="twitter:description" content="Personal site" />
-  <meta name="twitter:image" content="https://chukaze.dev" />
+  <meta name="twitter:card" content={article.thumbnail ? 'summary_large_image' : 'summary'} />
+  <meta name="twitter:title" content={article.title} />
+  <meta name="twitter:description" content={article.header} />
+  {#if article.thumbnail}
+    <meta name="twitter:image" content={article.thumbnail} />
+  {/if}
 </svelte:head>
 <section class="py-20">
 	<h1 class="mb-8 text-4xl font-bold text-purple-300">{article.title}</h1>

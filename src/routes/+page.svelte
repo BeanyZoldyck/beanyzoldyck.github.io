@@ -18,6 +18,12 @@ this blog doesn't look good enough to call a "portfolio"`.split('\n')
   let intro = $derived(intros[index]);
 </script>
 
+<svelte:head>
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:title" content="chukaze" />
+	<meta name="twitter:description" content="Chuka’s personal site, blog, and projects." />
+</svelte:head>
+
 <section class="py-20">
 	<h1 class="mb-6 text-5xl font-bold text-purple-300 md:text-6xl">
 		hi, i'm <span class="text-purple-200">chuka</span>

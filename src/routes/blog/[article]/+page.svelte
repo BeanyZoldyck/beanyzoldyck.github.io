@@ -7,7 +7,7 @@
 		title: string;
 		header: string;
 		edited: number;
-    thumbnail: string;
+    thumbnail?: string;
 	}
 	const articles: Array<ArticleData> = [
 		{
