@@ -54,7 +54,7 @@ return str.startsWith(head,1) || str.startsWith(head,0)
   {#if article.thumbnail}
     <meta property="og:image" content={article.thumbnail} />
   {/if}
-  <meta property="og:url" content="https://chukaze.dev" />
+  <meta property="og:url" content={`https://chukaze.dev/blog/${article.link}/`} />
   <meta property="og:type" content="website" />
 
   <!-- Twitter Card Tags -->
