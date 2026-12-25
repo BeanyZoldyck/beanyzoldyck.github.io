@@ -1,4 +1,5 @@
 <script>
+	import { resolve } from '$app/paths';
 	import Skill from './skill.svelte';
   let skills = [
 
@@ -18,11 +19,42 @@
 			<p class="text-lg text-purple-400">i'm someone who loves to learn by doing things.</p>
 		</div>
 
-		<div class="border-l-2 border-purple-700 pl-6">
-			<p class="text-lg text-purple-400">
-				i am self taught in programming, first learning python in highscool and from there getting into ML/webdev (non slop).
+		<section class="space-y-4 border-l-2 border-purple-700 pl-6 text-lg text-purple-400">
+			<h2 class="text-2xl font-bold text-purple-300">programming hobbyist since 2018</h2>
+			<p>
+				i started teaching myself python in high school and have been making things ever since.
+				along the way, i got into ML/webdev (non slop).
 			</p>
-		</div>
+			<p>
+				some projects i've worked on that still live in my head rent-free, no down payment, 0% APR,
+				with utilities included:
+			</p>
+			<ul class="list-disc space-y-3 pl-5 [&_a]:text-purple-700">
+				<li>
+					<strong><a href="https://github.com/BeanyZoldyck/llm.c" target="_blank">llm.c</a></strong>
+					— a transformer i'm building from scratch in dependency-free C. still in progress.
+				</li>
+				<li>
+					<strong>minesweeper solvers</strong> — a
+					<a href="https://youtu.be/FPXdvievsSc" target="_blank">computer-vision version</a>
+					that reads the board and plays using heuristics, and a newer implementation in Jev,
+					<a href="https://github.com/BeanyZoldyck/jevsweeper" target="_blank">JevSweeper</a>.
+				</li>
+				<li>
+					<strong><a href={resolve('/blog/EE/')}>ezeoke encryption</a></strong> — an experimental cipher i
+					designed in 2019. <a href="https://youtu.be/RSrvundXGhw" target="_blank">demo</a>.
+				</li>
+				<li>
+					<strong>
+						<a
+							href="https://github.com/BeanyZoldyck/provenance/tree/main/firmware/tdongle-s3-bridge"
+							target="_blank">raspberry pi setup dongle</a>
+					</strong>
+					— ESP32-S3 firmware written in C to bootstrap a headless pi and display its address for
+					SSH or VNC. <a href="https://youtu.be/ARSFQobbRds" target="_blank">demo</a>.
+				</li>
+			</ul>
+		</section>
 
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
@@ -82,7 +114,7 @@
 		</div>
 		<h2 class="mt-12 mb-6 text-2xl font-bold text-purple-300">passions</h2>
 		<div class="grid gap-3">
-      {#each skills.sort(() => Math.random()-0.5) as skill}
+      {#each skills.sort(() => Math.random()-0.5) as skill (skill)}
         <Skill {skill}></Skill>
 
 {/each}
