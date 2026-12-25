@@ -67,21 +67,65 @@
 				>, where I enjoy researching and developing AI video tooling
 			</p>
 		</div>
-		<div class="border-l-2 border-purple-700 pl-6">
-			<p class="text-lg text-purple-400">
+		<section class="space-y-4 border-l-2 border-purple-700 pl-6 text-lg text-purple-400">
+			<p>
 				my hobbies include <a
 					href="https://x.com/chuka_ze/status/2125090414302802039?s=20"
 					class="text-purple-700"
 					target="_blank"
 				>
 					lifting</a
-				> & 
+				> &
 				<!-- <a href="https://youtu.be/5QIY6ID1YlM" class="text-purple-700" target="_blank">Overwatch</a>,  -->
 				<a href="https://devpost.com/cezeoke" class="text-purple-700" target="_blank">hackathons</a
 				>
         <!-- linked are my proudest acheivments in those passions. -->
 			</p>
-		</div>
+			<h2 class="text-2xl font-bold text-purple-300">hackathon wins</h2>
+			<p>
+				in 2026, i won 12 awards across 9 hackathons, including a prize at every midwest hackathon
+				i entered (7 for 7).
+			</p>
+			<ul class="list-disc space-y-3 pl-5 [&_a]:text-purple-700">
+				<li>
+					<strong><a href="https://devpost.com/software/neurogrep" target="_blank">Provenance</a></strong>
+					— 2nd overall at Hack The Nest. <a href={resolve('/blog/prov/')}>write-up</a>.
+				</li>
+				<li>
+					<strong><a href="https://devpost.com/software/ender-s-bench" target="_blank">Ender's Bench</a></strong>
+					— Best Use of Spacetime at Cal Hacks 13.0.
+				</li>
+				<li>
+					<strong><a href="https://devpost.com/software/peeki" target="_blank">:Peeki</a></strong>
+					— won the Relay Interactive Agents track at MHacks 2026.
+				</li>
+				<li>
+					<strong><a href="https://devpost.com/software/moggie" target="_blank">MOGGIE</a></strong>
+					— Best Use of QNX and Most Creative Use of Pika at the UC Berkeley AI Hackathon 2026.
+				</li>
+				<li>
+					<strong><a href="https://devpost.com/software/tether-nw1i2x" target="_blank">Tether</a></strong>
+					— 1st overall at WayneHacks 4.
+				</li>
+				<li>
+					<strong><a href="https://devpost.com/software/hijac" target="_blank">Hijac</a></strong>
+					— 1st in the Social Impact track at JacHacks.
+				</li>
+				<li>
+					<strong><a href="https://devpost.com/software/embettered" target="_blank">PinPoint</a></strong>
+					— 2nd overall and MLH Best Use of Vultr at Grizzhacks 8.
+				</li>
+				<li>
+					<strong><a href="https://devpost.com/software/x-wrapped" target="_blank">X Wrapped</a></strong>
+					— Best Use of Magic Hour at FalconHacks by MongoDB.
+				</li>
+				<li>
+					<strong><a href="https://devpost.com/software/checkpoint-bywsm1" target="_blank">Checkpoint</a></strong>
+					— won the Hardware Track and the Jaseci Labs award for Best Use of Agentic AI at
+					RocketHacks 2026.
+				</li>
+			</ul>
+		</section>
 
 		<div class="border-l-2 border-purple-700 pl-6">
 			<p class="text-lg text-purple-400">
