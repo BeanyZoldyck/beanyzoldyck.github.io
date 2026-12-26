@@ -11,6 +11,10 @@
   let intros: Array<string> = `intermittent things doer
 *not* a frontend dev...
 committed to the "tech hipster" bit
+your one-stop slop shop!
+all hallucinations are my own
+despite the copius amounts of purple, this site isnt just ai..
+an artisinal, handwritten blogsite
 lowercase enjoyer
 dont look at the site's source code it'll ruin your day
 this blog doesn't look good enough to call a "portfolio"`.split('\n')

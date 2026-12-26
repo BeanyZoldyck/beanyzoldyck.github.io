@@ -2,17 +2,16 @@
 	import './layout.css';
 	import { resolve } from '$app/paths';
   import {onMount} from 'svelte'
-  let blurbs: Array<string> = `artisinal, handwritten blogsite
-completely handwritten website. (excluding the million libraries...)
-despite the copius amounts of purple, this site isnt just ai..
-I manually wrote this site's content—including that em dash
-no matrices were multiplied in the writing of this site
-No LLMs. just me, a keyboard, and copious free time
-I want the 2 people visiting this site to know: I don't use AI to write (0/2 care)
-all hallucinations on this site are my own
-chukaze.dev is 99.9% promptless!
-0-slop nothing-back-guarantee!!
-this was written by 1 (me) person and zero (0) GPUs`.split('\n')
+  let blurbs: Array<string> = `100% artisanal, locally-sourced slop
+several matrices were multiplied in the making of this site
+proudly written by an underpaid agent in a trench coat
+all hallucinations are my own
+tokenuinely handcrafted (on max thinking)
+powered by IBM Bob and a prayer
+i want the 2 people visiting this site to know: this is slop (0/2 care)
+chukaze.dev: now with 100% more prompt injection!
+0-thought, all-slop, nothing-back-guarantee!!
+written by 1 (me) person and an irresponsible number of GPUs`.split('\n')
   let index = $state(Number.parseInt(Math.abs(Math.random())*blurbs.length))
   let blurb = $derived(blurbs[index]);
 	let { children } = $props();
