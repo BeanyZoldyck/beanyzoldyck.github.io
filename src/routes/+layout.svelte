@@ -2,16 +2,45 @@
 	import './layout.css';
 	import { resolve } from '$app/paths';
   import {onMount} from 'svelte'
-  let blurbs: Array<string> = `100% artisanal, locally-sourced slop
-several matrices were multiplied in the making of this site
-proudly written by an underpaid agent in a trench coat
-all hallucinations are my own
-tokenuinely handcrafted (on max thinking)
+  let blurbs: Array<string> = `all hallucinations are my own
+ever since I was a kid, I dreamt of optimizing inference pipelines
+i use debian sid btw
+I did not care for Rust. It insists upon itself.
+“grep? The claude code tool?”
+if your agents arent planning an escape, are you truly prompting hard enough?
+"I wouldn’t know, I don’t make typos in my prompts."
+i havent manually written a commit message in months
+push an API key to hub? new agent. accidentally 'rm -rf *'? new agent.
+get curved by your crush? '/clear'
+if you ever get the urge to correct somebody, remember you cant make an model change its system prompt via api
+real ibm BOBMAXXER 
+claudelets dni
 powered by IBM Bob and a prayer
-i want the 2 people visiting this site to know: this is slop (0/2 care)
-chukaze.dev: now with 100% more prompt injection!
-0-thought, all-slop, nothing-back-guarantee!!
-written by 1 (me) person and an irresponsible number of GPUs`.split('\n')
+I am tokenuinely losing it 
+>1.0 hackathon prize / hackathons attended ratio
+no crying in the casino
+there was a time I felt insecure about not being good at regex
+do not subscribe to the "pointers are complicated" meme
+any laptop above 14" is a meme
+I'm too lazy to install a debugger
+compute was never the moat. it was always scaling laws
+open weights enjoyer
+90% of software "engineers" are slop merchants with zero attention to detail. t. that 90%
+bloated yet not suited for anything in particular
+just velocity brained
+nonstandard queries only
+perpetually sidequesting
+my favorite color is purple/black, if you couldn't tell
+intermittent things doer
+I'm *not* a frontend dev...
+despite the copius amounts of purple, this site isnt just ai..
+this blog doesn't look good enough to call a "portfolio"
+an artisinal, handwritten blogsite
+lowercase enjoyers 
+dont look at the site's source code it'll ruin your day
+committed to the "tech hipster" bit
+I stopped seeing it as cheating myself, and succumbed to the vibes
+why would you ever spend your token money on your gf, family, or food?`.split('\n')
   let index = $state(Number.parseInt(Math.abs(Math.random())*blurbs.length))
   let blurb = $derived(blurbs[index]);
 	let { children } = $props();
