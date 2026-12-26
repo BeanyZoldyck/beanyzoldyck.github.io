@@ -88,9 +88,9 @@
 
 	<div class="mt-8 min-h-24">
 		{#if active}
-			<div out:fade={{ duration: 100 }}>
+			<div out:fade={{ duration: 120 }}>
 				{#key active}
-					<div in:fade={{ duration: 150 }} class="border-l-2 border-purple-700 pl-6">
+					<div in:fade|global={{ duration: 200 }} class="border-l-2 border-purple-700 pl-6">
 						<p class="mb-1 text-xs text-purple-500">{previewLabels[active]}</p>
 
 						{#if active === 'about'}
