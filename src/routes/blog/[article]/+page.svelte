@@ -48,7 +48,7 @@
 			title: 'provenance',
 			header: 'How do you actually trust anything you see on the internet?',
 			edited: 1794916967994,
-      thumbnail: "https://chukaze.dev/pics/prov2.png"
+      thumbnail: "https://chukaze.dev/pics/prov0.png"
 		},
 	];
 	function getArticle(ref: string): ArticleData {

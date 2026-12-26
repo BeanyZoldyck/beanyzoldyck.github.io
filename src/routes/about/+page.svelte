@@ -83,8 +83,7 @@
 			</p>
 			<h2 class="text-2xl font-bold text-purple-300">hackathon wins</h2>
 			<p>
-				in 2026, i won 12 awards across 9 hackathons, including a prize at every midwest hackathon
-				i entered (7 for 7).
+				in 2026, i won 14 awards across 9 hackathons (counting  "most questionable use of 24 hours" at UC Berkeley, and the mlh x dev.to writing challenge for Provenance)
 			</p>
 			<ul class="list-disc space-y-3 pl-5 [&_a]:text-purple-700">
 				<li>
