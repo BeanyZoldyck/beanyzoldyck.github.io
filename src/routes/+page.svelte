@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { fade } from 'svelte/transition';
 	import { resolve } from '$app/paths';
 	import { latestBlog, latestProject, latestDemo } from '$lib/content';
 
@@ -27,7 +28,7 @@
 		{ label: 'email', route: '/email' },
 		{ label: 'github', href: 'https://github.com/BeanyZoldyck', external: true },
 		{ label: 'x', href: 'https://x.com/chuka_ze', external: true },
-		{ label: 'linkedin', href: 'https://linkedin.com/in/chukaze', external: true },
+		{ label: 'linkedin', href: 'https://linkedin.com/in/chukaze', external: true }
 	];
 
 	let things = $state<Category[]>([
@@ -66,7 +67,13 @@
 			<a
 				href={resolve(thing.route)}
 				onmouseenter={() => (active = thing.id)}
+				onmouseleave={() => {
+					if (active === thing.id) active = null;
+				}}
 				onfocus={() => (active = thing.id)}
+				onblur={() => {
+					if (active === thing.id) active = null;
+				}}
 				class={[
 					'border px-6 py-3 transition-colors',
 					active === thing.id
@@ -81,74 +88,79 @@
 
 	<div class="mt-8 min-h-24">
 		{#if active}
-			<div class="border-l-2 border-purple-700 pl-6">
-				<p class="mb-1 text-xs text-purple-500">{previewLabels[active]}</p>
+			<div out:fade={{ duration: 100 }}>
+				{#key active}
+					<div in:fade={{ duration: 150 }} class="border-l-2 border-purple-700 pl-6">
+						<p class="mb-1 text-xs text-purple-500">{previewLabels[active]}</p>
 
-				{#if active === 'about'}
-					<a
-						href={resolve('/about')}
-						class="inline-block text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
-					>
-						AI Engineer at Magic Hour
-					</a>
-					<p class="mt-1 text-sm text-purple-400">
-						sideproject connoisseur · recovering hacakathon addict · local ai / hardware sidequester
-	 				</p>
-				{:else if active === 'blog'}
-					<a
-						href={resolve('/blog/[article]', { article: latestBlog.link })}
-						class="inline-block text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
-					>
-						{latestBlog.title}
-					</a>
-					<p class="mt-1 text-sm text-purple-400">{latestBlog.desc}</p>
-				{:else if active === 'projects'}
-					<a
-						href={latestProject.link}
-						target="_blank"
-						rel="external noopener noreferrer"
-						class="inline-flex items-baseline gap-1.5 text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
-					>
-						<span>{latestProject.title}</span><span
-							class="text-sm font-normal text-purple-500"
-							aria-hidden="true">↗</span
-						>
-					</a>
-					<p class="mt-1 text-sm text-purple-400">{latestProject.desc}</p>
-				{:else if active === 'demos'}
-					<a
-						href={resolve('/demos/[demo]', { demo: latestDemo.link })}
-						class="inline-block text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
-					>
-						{latestDemo.name}
-					</a>
-					<p class="mt-1 text-sm text-purple-400">{latestDemo.desc}</p>
-				{:else if active === 'contact'}
-					<div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1 text-base">
-						{#each contactLinks as link, i (link.label)}
-							{#if i > 0}
-								<span class="text-purple-700" aria-hidden="true">·</span>
-							{/if}
-							{#if link.external}
-								<a
-									href={link.href}
-									target="_blank"
-									rel="external noopener noreferrer"
-									class="font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
+						{#if active === 'about'}
+							<a
+								href={resolve('/about')}
+								class="inline-block text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
+							>
+								AI Engineer at Magic Hour
+							</a>
+							<p class="mt-1 text-sm text-purple-400">
+								sideproject juggler · recovering hacakathon addict · sperging about local ai or
+								hardware
+							</p>
+						{:else if active === 'blog'}
+							<a
+								href={resolve('/blog/[article]', { article: latestBlog.link })}
+								class="inline-block text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
+							>
+								{latestBlog.title}
+							</a>
+							<p class="mt-1 text-sm text-purple-400">{latestBlog.desc}</p>
+						{:else if active === 'projects'}
+							<a
+								href={latestProject.link}
+								target="_blank"
+								rel="external noopener noreferrer"
+								class="inline-flex items-baseline gap-1.5 text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
+							>
+								<span>{latestProject.title}</span><span
+									class="text-sm font-normal text-purple-500"
+									aria-hidden="true">↗</span
 								>
-									{link.label}
-								</a>
-							{:else}
-								<a
-									href={resolve(link.route)}
-									class="font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
-								>
-									{link.label}
-								</a>
-							{/if}
-						{/each}
+							</a>
+							<p class="mt-1 text-sm text-purple-400">{latestProject.desc}</p>
+						{:else if active === 'demos'}
+							<a
+								href={resolve('/demos/[demo]', { demo: latestDemo.link })}
+								class="inline-block text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
+							>
+								{latestDemo.name}
+							</a>
+							<p class="mt-1 text-sm text-purple-400">{latestDemo.desc}</p>
+						{:else if active === 'contact'}
+							<div class="flex flex-wrap items-baseline gap-x-2.5 gap-y-1 text-base">
+								{#each contactLinks as link, i (link.label)}
+									{#if i > 0}
+										<span class="text-purple-700" aria-hidden="true">·</span>
+									{/if}
+									{#if link.external}
+										<a
+											href={link.href}
+											target="_blank"
+											rel="external noopener noreferrer"
+											class="font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
+										>
+											{link.label}
+										</a>
+									{:else}
+										<a
+											href={resolve(link.route)}
+											class="font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
+										>
+											{link.label}
+										</a>
+									{/if}
+								{/each}
+							</div>
+						{/if}
 					</div>
-				{/if}
+				{/key}
 			</div>
 		{/if}
 	</div>
