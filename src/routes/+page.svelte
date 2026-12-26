@@ -28,7 +28,6 @@
 		{ label: 'github', href: 'https://github.com/BeanyZoldyck', external: true },
 		{ label: 'x', href: 'https://x.com/chuka_ze', external: true },
 		{ label: 'linkedin', href: 'https://linkedin.com/in/chukaze', external: true },
-		{ label: 'devpost', href: 'https://devpost.com/cezeoke', external: true }
 	];
 
 	let things = $state<Category[]>([
@@ -90,11 +89,11 @@
 						href={resolve('/about')}
 						class="inline-block text-lg font-bold text-purple-200 decoration-purple-700 underline-offset-4 transition-colors hover:text-purple-100 hover:underline"
 					>
-						AI video tooling at Magic Hour
+						AI Engineer at Magic Hour
 					</a>
 					<p class="mt-1 text-sm text-purple-400">
-						programming since 2018 · 14 hackathon awards in 2026
-					</p>
+						sideproject connoisseur · recovering hacakathon addict · local ai / hardware sidequester
+	 				</p>
 				{:else if active === 'blog'}
 					<a
 						href={resolve('/blog/[article]', { article: latestBlog.link })}

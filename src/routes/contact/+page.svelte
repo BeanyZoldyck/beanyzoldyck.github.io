@@ -149,7 +149,7 @@ rx="15%"><path fill="currentColor" d="M140.47 203.94h-17.44v104.47h17.45c10.155-
 		</div>
 
 		<div class="border-l-2 border-purple-700 pl-6">
-			<p class="mb-4 text-lg text-purple-400">find me online (look away if you hate misalignment):</p>
+			<p class="mb-4 text-lg text-purple-400">find me online (CW: icons are as aligned as Claude):</p>
 			<div class="grid w-100 grid-cols-2 space-y-4">
 				{#each contacts.sort(() => Math.random() - 0.5) as contact}
 					<!-- content here -->
