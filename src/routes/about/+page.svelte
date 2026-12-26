@@ -149,8 +149,8 @@
 					>gemini-decision-1</a
 				>/<a href="https://typesafe.ai/blog/jev-1-14" class="text-purple-700" target="_blank"
 					>jev</a
-				>, <a href="https://x.com/chuka_ze/status/2122833136467763578" class="text-purple-700" target="_blank"
-					>opus 5.5</a
+				>, <a href="https://aistudio.google.com/docs/models/gemini-4-neon" class="text-purple-700" target="_blank"
+					>gemini 4 neon</a
 				>, and <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-purple-700" target="_blank"
 					>qwen4</a
 				> (or really anything from The Big Baba).			</p>
