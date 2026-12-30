@@ -150,7 +150,7 @@
 					>gemini-decision-1</a
 				>/<a href="https://typesafe.ai/blog/jev-1-14" class="text-purple-700" target="_blank"
 					>jev</a
-				>, <a href="https://aistudio.google.com/docs/models/gemini-4-neon" class="text-purple-700" target="_blank"
+				>, <a href="https://x.com/chuka_ze/status/2136814731130273951?s=20" class="text-purple-700" target="_blank"
 					>gemini 4 neon</a
 				>, and <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" class="text-purple-700" target="_blank"
 					>qwen4</a

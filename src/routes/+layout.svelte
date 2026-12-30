@@ -44,6 +44,26 @@ why would you ever spend your token money on your gf, family, or food?`.split('\
   let index = $state(Number.parseInt(Math.abs(Math.random())*blurbs.length))
   let blurb = $derived(blurbs[index]);
 	let { children } = $props();
+
+	type Theme = 'purple' | 'gruvbox';
+	let theme = $state<Theme>('purple');
+
+	onMount(() => {
+		theme = document.documentElement.dataset.theme === 'gruvbox' ? 'gruvbox' : 'purple';
+	});
+
+	function toggleTheme() {
+		const next: Theme = theme === 'gruvbox' ? 'purple' : 'gruvbox';
+		theme = next;
+		if (next === 'gruvbox') {
+			document.documentElement.dataset.theme = 'gruvbox';
+		} else {
+			delete document.documentElement.dataset.theme;
+		}
+		try {
+			localStorage.setItem('theme', next);
+		} catch {}
+	}
 onMount(()=>{return;
 const starsWrapper = document.querySelector("body");
 
@@ -142,5 +162,24 @@ requestAnimationFrame(update);
 </main>
 
 <footer class="mt-12 border-t border-purple-900 py-6">
-	<div class="mx-auto max-w-4xl px-6 text-sm text-purple-500" onclick={()=>{index++; index %= blurbs.length}}> {blurb}</div>
+	<div class="mx-auto flex max-w-4xl items-center justify-between gap-4 px-6">
+		<button
+			type="button"
+			class="cursor-pointer text-left text-sm text-purple-500"
+			onclick={() => {
+				index++;
+				index %= blurbs.length;
+			}}
+		>
+			{blurb}
+		</button>
+		<button
+			type="button"
+			onclick={toggleTheme}
+			aria-label="Toggle color theme"
+			class="shrink-0 cursor-pointer border border-purple-900 px-2.5 py-1 text-xs text-purple-300 transition-colors hover:border-purple-500 hover:text-purple-200"
+		>
+			[theme: {theme}]
+		</button>
+	</div>
 </footer>

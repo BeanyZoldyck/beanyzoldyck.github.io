@@ -95,7 +95,7 @@
 						</a>
 						<p class="mt-1 text-sm text-purple-400">
 							sideproject juggler · recovering hacakathon addict · sperging about local ai or
-							hardware
+							edge computing
 						</p>
 					{:else if active === 'blog'}
 						<a
