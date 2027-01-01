@@ -23,20 +23,19 @@ there was a time I felt insecure about not being good at regex
 do not subscribe to the "pointers are complicated" meme
 any laptop above 14" is a meme
 I'm too lazy to install a debugger
-compute was never the moat. it was always scaling laws
 open weights enjoyer
 90% of software "engineers" are slop merchants with zero attention to detail. t. that 90%
 bloated yet not suited for anything in particular
-just velocity brained
+ velocity brained
 nonstandard queries only
 perpetually sidequesting
 my favorite color is purple/black, if you couldn't tell
 intermittent things doer
 I'm *not* a frontend dev...
-despite the copius amounts of purple, this site isnt just ai..
+a taste you can't prompt..
 this blog doesn't look good enough to call a "portfolio"
 an artisinal, handwritten blogsite
-lowercase enjoyers 
+lowercase enjoyer
 dont look at the site's source code it'll ruin your day
 committed to the "tech hipster" bit
 I stopped seeing it as cheating myself, and succumbed to the vibes
